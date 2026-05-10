@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="description" content="Gecko Tongue Catcher - Un gioco 3D dove un geco cattura i moscerini con la lingua!">
+    <title>Gecko Tongue Catcher 🦎</title>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- UI Overlay -->
+    <div id="ui-overlay">
+        <div id="score-panel">
+            <div id="score-label">SCORE</div>
+            <div id="score-value">0</div>
+        </div>
+        <div id="combo-panel">
+            <div id="combo-value"></div>
+        </div>
+        <div id="flies-panel">
+            <div id="flies-label">🪰 FLIES</div>
+            <div id="flies-value">0</div>
+        </div>
+        
+        <!-- Inventory Panel -->
+        <div id="inventory-panel">
+            <div class="inventory-slot" id="slot-0" onclick="usePowerupSlot(0)">
+                <span class="slot-key">1</span>
+                <span class="slot-icon" id="slot-icon-0"></span>
+            </div>
+            <div class="inventory-slot" id="slot-1" onclick="usePowerupSlot(1)">
+                <span class="slot-key">2</span>
+                <span class="slot-icon" id="slot-icon-1"></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Catch feedback -->
+    <div id="catch-feedback"></div>
+    
+    <!-- Encouragement Message -->
+    <div id="encouragement-msg"></div>
+
+    <!-- Start Screen -->
+    <div id="start-screen">
+        <div id="start-content">
+            <h1 id="game-title">🦎 GECKO CATCHER</h1>
+            <p id="game-subtitle">Clicca sui moscerini per catturarli!</p>
+            <button id="start-button">GIOCA!</button>
+        </div>
+    </div>
+
+    <canvas id="game-canvas"></canvas>
+
+    <script src="https://cdn.jsdelivr.net/npm/three@0.157.0/build/three.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>
